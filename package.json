@@ -1,0 +1,45 @@
+{
+  "name": "website-generator-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server that provides website generation tools using free LLMs",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "website-generator-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:unix": "tsc && chmod 755 build/index.js",
+    "dev": "tsc && node build/index.js",
+    "start": "node build/index.js",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "mcp",
+    "website-generator",
+    "ai",
+    "llm",
+    "groq",
+    "gemini"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.19.0",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dotenv": "^17.2.2",
+    "groq-sdk": "^0.7.0",
+    "prettier": "^3.3.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.2"
+  },
+  "files": [
+    "build"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
